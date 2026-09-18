@@ -1,8 +1,8 @@
 namespace CardGame
 {
-    public partial class Form2 : Form
+    public partial class GameForm : Form
     {
-        Form1 form1;
+        StartForm startForm;
         GameSettings settings;
         string nickname;
 
@@ -27,17 +27,17 @@ namespace CardGame
 
         Image backImage;
 
-        public Form2()
+        public GameForm()
         {
             InitializeComponent();
             ApplyTheme();
         }
 
-        public Form2(GameSettings settings, string nickname, Form1 form1) : this()
+        public GameForm(GameSettings settings, string nickname, StartForm startForm) : this()
         {
             this.settings = settings;
             this.nickname = nickname;
-            this.form1 = form1;
+            this.startForm = startForm;
         }
 
         /////// 카드 정보
@@ -131,8 +131,8 @@ namespace CardGame
                 Math.Min(desiredHeight, workingArea.Height - 60));
         }
 
-        /////// Form2가 처음 로드될 때 카드 생성 및 배치
-        private void Form2_Load(object sender, EventArgs e)
+        /////// GameForm이 처음 로드될 때 카드 생성 및 배치
+        private void GameForm_Load(object sender, EventArgs e)
         {
             try
             {
@@ -384,7 +384,7 @@ namespace CardGame
             click_enable = false;
             allowClose = true;
 
-            form1.PlayTime = cnt;
+            startForm.PlayTime = cnt;
 
             MessageBox.Show(
                 "모든 카드를 맞췄습니다!\n\n" +
@@ -418,7 +418,7 @@ namespace CardGame
         }
 
         /////// 게임 도중 창을 닫을 때 확인
-        private void Form2_FormClosing(object sender, FormClosingEventArgs e)
+        private void GameForm_FormClosing(object sender, FormClosingEventArgs e)
         {
             if (allowClose || cnt_matching == cardCount / 2)
                 return;
@@ -443,7 +443,7 @@ namespace CardGame
         }
 
         /////// 게임폼이 닫히면 불러온 이미지 해제
-        private void Form2_FormClosed(object sender, FormClosedEventArgs e)
+        private void GameForm_FormClosed(object sender, FormClosedEventArgs e)
         {
             for (int i = 0; i < frontImages.Count; i++)
             {

@@ -1,17 +1,17 @@
 namespace CardGame
 {
-    public partial class Form3 : Form
+    public partial class RankingForm : Form
     {
         List<GameRecord> gameRecords = new List<GameRecord>();
         string selectedDifficulty = "쉬움";
 
-        public Form3()
+        public RankingForm()
         {
             InitializeComponent();
             ApplyTheme();
         }
 
-        public Form3(
+        public RankingForm(
             List<GameRecord> gameRecords,
             string selectedDifficulty = "쉬움") : this()
         {
@@ -19,7 +19,7 @@ namespace CardGame
             this.selectedDifficulty = selectedDifficulty;
         }
 
-        private void Form3_Load(object sender, EventArgs e)
+        private void RankingForm_Load(object sender, EventArgs e)
         {
             Add_Rank(listView1, "쉬움");
             Add_Rank(listView2, "보통");

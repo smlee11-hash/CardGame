@@ -1,6 +1,6 @@
 namespace CardGame
 {
-    public partial class Form1 : Form
+    public partial class StartForm : Form
     {
         List<GameRecord> gameRecords = new List<GameRecord>();
         DialogResult result;
@@ -9,7 +9,7 @@ namespace CardGame
         public int PlayTime { get; set; }
         public string Difficulty { get; set; }
 
-        public Form1()
+        public StartForm()
         {
             InitializeComponent();
             ApplyTheme();
@@ -42,7 +42,7 @@ namespace CardGame
                 settings.PreviewMiliSec = 4000;
                 settings.PenaltyMiliSec = 1000;
 
-                Form2 gameForm = new Form2(settings, Nickname, this);
+                GameForm gameForm = new GameForm(settings, Nickname, this);
                 result = gameForm.ShowDialog(this);
                 gameForm.Dispose();
             }
@@ -55,7 +55,7 @@ namespace CardGame
                 settings.PreviewMiliSec = 7000;
                 settings.PenaltyMiliSec = 2000;
 
-                Form2 gameForm = new Form2(settings, Nickname, this);
+                GameForm gameForm = new GameForm(settings, Nickname, this);
                 result = gameForm.ShowDialog(this);
                 gameForm.Dispose();
             }
@@ -68,7 +68,7 @@ namespace CardGame
                 settings.PreviewMiliSec = 10000;
                 settings.PenaltyMiliSec = 2000;
 
-                Form2 gameForm = new Form2(settings, Nickname, this);
+                GameForm gameForm = new GameForm(settings, Nickname, this);
                 result = gameForm.ShowDialog(this);
                 gameForm.Dispose();
             }
@@ -89,9 +89,9 @@ namespace CardGame
 
             txtNickname.Clear();
 
-            Form3 form3 = new Form3(gameRecords, Difficulty);
-            form3.ShowDialog(this);
-            form3.Dispose();
+            RankingForm rankingForm = new RankingForm(gameRecords, Difficulty);
+            rankingForm.ShowDialog(this);
+            rankingForm.Dispose();
         }
 
         private void btn_Recod_Click(object sender, EventArgs e)
@@ -99,9 +99,9 @@ namespace CardGame
             GameRecordRepository repository = new GameRecordRepository();
             gameRecords = repository.GetAllRecords();
 
-            Form3 form3 = new Form3(gameRecords, GetSelectedDifficulty());
-            form3.ShowDialog(this);
-            form3.Dispose();
+            RankingForm rankingForm = new RankingForm(gameRecords, GetSelectedDifficulty());
+            rankingForm.ShowDialog(this);
+            rankingForm.Dispose();
         }
 
         private string GetSelectedDifficulty()

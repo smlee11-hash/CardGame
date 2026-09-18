@@ -1,6 +1,6 @@
 namespace CardGame
 {
-    partial class Form1
+    partial class StartForm
     {
         private System.ComponentModel.IContainer components = null;
 
@@ -239,7 +239,7 @@ namespace CardGame
             lblFooter.Size = new Size(254, 15);
             lblFooter.Text = "최고 기록은 데이터베이스에 자동 저장됩니다.";
             // 
-            // Form1
+            // StartForm
             // 
             AcceptButton = btnStart;
             AutoScaleMode = AutoScaleMode.Font;
@@ -255,7 +255,7 @@ namespace CardGame
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MainMenuStrip = menuStrip1;
             MaximizeBox = false;
-            Name = "Form1";
+            Name = "StartForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "기억력 카드 맞추기";
             menuStrip1.ResumeLayout(false);

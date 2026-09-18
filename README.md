@@ -66,11 +66,11 @@ Windows Forms의 기본 컨트롤을 단순히 배치하는 데서 끝내지 않
 ```text
 Program.cs
    ↓
-Form1: 닉네임·난이도 선택, 게임 시작, 순위 조회, 테마 변경
-   ├─ Form2: 카드 생성·배치, 매칭 판정, 시간·시도 횟수 관리
-   └─ Form3: 난이도별 최고 기록 표시
+StartForm: 닉네임·난이도 선택, 게임 시작, 순위 조회, 테마 변경
+   ├─ GameForm: 카드 생성·배치, 매칭 판정, 시간·시도 횟수 관리
+   └─ RankingForm: 난이도별 최고 기록 표시
 
-Form1 / Form3
+StartForm / RankingForm
    ↓
 GameRecordRepository
    ↓
@@ -82,9 +82,9 @@ MySQL game_record 데이터베이스
 ```text
 CardGame/
 ├─ Program.cs
-├─ Form1.cs / Form1.Designer.cs
-├─ Form2.cs / Form2.Designer.cs
-├─ Form3.cs / Form3.Designer.cs
+├─ StartForm.cs / StartForm.Designer.cs
+├─ GameForm.cs / GameForm.Designer.cs
+├─ RankingForm.cs / RankingForm.Designer.cs
 ├─ GameSettings.cs
 ├─ GameRecord.cs
 ├─ GameRecordRepository.cs
@@ -111,8 +111,7 @@ CardGame/
 
 ## 현재 확인된 한계
 
-- 게임 규칙과 화면 코드가 `Form2`에 함께 있어 자동화 테스트가 어렵습니다.
-- `Form1`, `Form2`, `Form3`처럼 화면 이름만으로 역할을 알기 어렵습니다.
+- 게임 규칙과 화면 코드가 `GameForm`에 함께 있어 자동화 테스트가 어렵습니다.
 - 실제 DB 접속 설정인 `recordsettings.json`은 Git에서 제외하며 예제 파일을 복사해 사용합니다.
 - 닉네임 길이와 일부 입력값 검증이 DB 제약과 완전히 맞춰져 있지 않습니다.
 - 기록 전체를 조회한 후 화면에서 정렬하므로 데이터가 많아질 때 비효율적입니다.
@@ -124,10 +123,9 @@ CardGame/
 
 1. DB 계정과 비밀번호를 별도 사용자 설정으로 관리
 2. 이미지 라이선스 확인 또는 직접 제작한 카드 이미지로 교체
-3. `Form1`·`Form2`·`Form3`를 역할이 드러나는 이름으로 변경
-4. 매칭 규칙과 게임 상태를 UI에서 분리하고 단위 테스트 추가
-5. .NET 8 이상으로 업그레이드
-6. 실제 게임 화면 스크린샷 추가
+3. 매칭 규칙과 게임 상태를 UI에서 분리하고 단위 테스트 추가
+4. .NET 8 이상으로 업그레이드
+5. 실제 게임 화면 스크린샷 추가
 
 ## 포트폴리오에서의 위치
 

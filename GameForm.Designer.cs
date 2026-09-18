@@ -1,6 +1,6 @@
 namespace CardGame
 {
-    partial class Form2
+    partial class GameForm
     {
         private System.ComponentModel.IContainer components = null;
 
@@ -254,7 +254,7 @@ namespace CardGame
             timer1.Tick += timer1_Tick;
             timer2.Tick += timer2_Tick;
             // 
-            // Form2
+            // GameForm
             // 
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(244, 246, 252);
@@ -264,12 +264,12 @@ namespace CardGame
             Controls.Add(pnlHeader);
             Font = new Font("맑은 고딕", 9F);
             MinimumSize = new Size(850, 700);
-            Name = "Form2";
+            Name = "GameForm";
             StartPosition = FormStartPosition.CenterParent;
             Text = "기억력 카드 맞추기 · 게임";
-            FormClosing += Form2_FormClosing;
-            FormClosed += Form2_FormClosed;
-            Load += Form2_Load;
+            FormClosing += GameForm_FormClosing;
+            FormClosed += GameForm_FormClosed;
+            Load += GameForm_Load;
             pnlHeader.ResumeLayout(false);
             pnlHeader.PerformLayout();
             pnlInformation.ResumeLayout(false);

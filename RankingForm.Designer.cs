@@ -1,6 +1,6 @@
 namespace CardGame
 {
-    partial class Form3
+    partial class RankingForm
     {
         private System.ComponentModel.IContainer components = null;
 
@@ -100,7 +100,7 @@ namespace CardGame
             btnClose.Text = "닫기";
             btnClose.Click += btnClose_Click;
             // 
-            // Form3
+            // RankingForm
             // 
             AcceptButton = btnClose;
             AutoScaleMode = AutoScaleMode.Font;
@@ -114,10 +114,10 @@ namespace CardGame
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
-            Name = "Form3";
+            Name = "RankingForm";
             StartPosition = FormStartPosition.CenterParent;
             Text = "기억력 카드 맞추기 · 순위";
-            Load += Form3_Load;
+            Load += RankingForm_Load;
             tabControl1.ResumeLayout(false);
             tabPage1.ResumeLayout(false);
             tabPage2.ResumeLayout(false);
