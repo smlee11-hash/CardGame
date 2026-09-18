@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet
+packages/
+*.nupkg
+
+# Local database connection settings
+recordsettings.json
+
+# Test and temporary files
+TestResults/
+*.tmp
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store

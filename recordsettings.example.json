@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "RecordDb": "Server=localhost;Port=3306;Database=game_record;User ID=cardgame_app;Password=CHANGE_THIS_PASSWORD;Character Set=utf8mb4;UseAffectedRows=true;"
+  }
+}
