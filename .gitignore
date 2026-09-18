@@ -20,6 +20,7 @@ recordsettings.json
 
 # Test and temporary files
 TestResults/
+demo-work/
 *.tmp
 *.log
 

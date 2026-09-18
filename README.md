@@ -14,6 +14,14 @@
 
 완성된 WinForms 소스코드와 카드 이미지, 새 컴퓨터용 MySQL 설치 스크립트 및 실행 안내문을 함께 제공합니다.
 
+## 시연 영상
+
+[![기억력 카드 맞추기 시연 영상](docs/demo-thumbnail.png)](docs/CardGame_Demo.mp4)
+
+[▶ 1분 시연 영상 보기](docs/CardGame_Demo.mp4)
+
+닉네임·난이도 선택부터 카드 미리보기, 짝 맞추기, MySQL 최고 기록 순위 조회까지 핵심 흐름을 약 1분으로 정리했습니다. 영상에는 한글 자막이 포함되어 있어 소리 없이도 확인할 수 있습니다.
+
 ## 만든 목적
 
 Windows Forms의 기본 컨트롤을 단순히 배치하는 데서 끝내지 않고 다음 과정을 하나의 프로그램으로 구현하는 것이 목표였습니다.
@@ -91,6 +99,10 @@ CardGame/
 ├─ UiTheme.cs
 ├─ Database/
 │  └─ game_record_setup.sql
+├─ docs/
+│  ├─ CardGame_Demo.mp4
+│  ├─ CardGame_Demo_Captions.srt
+│  └─ demo-thumbnail.png
 ├─ Resources/
 ├─ Properties/
 ├─ recordsettings.example.json
@@ -125,7 +137,7 @@ CardGame/
 2. 이미지 라이선스 확인 또는 직접 제작한 카드 이미지로 교체
 3. 매칭 규칙과 게임 상태를 UI에서 분리하고 단위 테스트 추가
 4. .NET 8 이상으로 업그레이드
-5. 실제 게임 화면 스크린샷 추가
+5. 게임 규칙과 DB 기능에 대한 자동화 테스트 추가
 
 ## 포트폴리오에서의 위치
 
